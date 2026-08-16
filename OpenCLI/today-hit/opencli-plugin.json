@@ -1,0 +1,6 @@
+{
+  "name": "today-hit",
+  "version": "0.1.0",
+  "description": "哈尔滨工业大学今日哈工大内容抓取命令集",
+  "opencli": ">=1.8.4"
+}

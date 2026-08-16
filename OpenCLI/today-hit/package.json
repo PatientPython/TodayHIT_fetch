@@ -1,0 +1,9 @@
+{
+  "name": "opencli-plugin-today-hit",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "哈尔滨工业大学今日哈工大内容抓取命令集",
+  "peerDependencies": {
+    "@jackwener/opencli": ">=1.8.4"
+  }
+}
